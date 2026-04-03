@@ -1,0 +1,153 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* #Media Queries
+================================================== */
+/* Smaller than standard 1200px (devices and browsers) */
+@media only screen and (max-width: 1200px) {
+.container {
+	width:90%;
+	margin:0 auto;
+}
+}
+@media only screen and (max-width: 1280px) {
+header{
+	/*padding:1%;*/
+	}
+
+
+}
+
+
+/* iPads (portrait and landscape) ----------- */
+@media only screen and (min-width : 600px) and (max-width : 1024px) {
+/* Styles */
+
+}
+/* iPads (portrait) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : portrait) {
+	
+	
+}
+/* iPads (landscape) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : landscape) {
+/* Styles */
+#main{
+	  width:100%;
+	  padding:0;
+	  margin:0 auto;
+	  padding-top:56px;
+	}
+}
+/* iPads (portrait) ----------- */
+@media only screen and (min-device-width : 768px) and (max-device-width : 1024px) and (orientation : portrait) {
+/* Styles */
+#main {
+    margin:0 auto;
+    padding:56px 0 0;
+    width:100%;
+}
+
+
+}
+
+@media only screen and (min-device-width : 480px) and (max-device-width : 767px) and (orientation : landscape) {
+#main{
+	padding:0px;
+	}
+
+}
+/* Mobile Landscape Size to Tablet Portrait (devices and browsers) */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+.col-sm-1, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-sm-10, .col-sm-11, .col-sm-12 {
+	width:100%;
+	padding:15px;
+}
+
+
+}
+@media only screen and (min-device-width : 320px) and (max-device-width : 480px) and (orientation : landscape){
+
+}
+/* Smartphones (portrait and landscape) ----------- */
+@media only screen and (min-device-width : 320px) and (max-device-width : 480px) {
+/* Styles */
+th, td {
+    font-size: 12px;
+}
+p{
+	text-align: justify;
+}
+.col-sm-1, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-sm-10, .col-sm-11, .col-sm-12 {
+	width:100%;
+	padding:15px;
+}
+.fa_menuarrow{
+	display:none!important;
+	}
+
+.main_body{
+	display: block;
+}
+.mobile_header{
+	display: block;
+}
+.main_body .form_wrapper .form_box form .logo_box{
+	display: none;
+}
+.main_body .form_wrapper .form_box form .hash_img{
+	display: none;
+}
+.main_body .form_wrapper .form_box form .indias_no1{
+	display: none;
+}
+.main_body .form_wrapper .form_box{
+	width: 100vw;
+	max-width: 100%;
+	margin: 0;
+}
+.main_body .form_wrapper .form_box form .terms_conditn label{
+	padding: 0 10px 0 10px;
+}
+.main_body .form_wrapper .form_box form .last_box{
+	padding: 15px 0 0 0;
+	display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.policy_wrapper .policy_box {
+    width: 90%;
+    height: 90vh;
+    margin: 5vh auto;
+}
+
+
+.thankyou_body .img_box_mobile{
+	display: block;
+}
+.thankyou_body .img_box_desktop{
+	display: none;
+}
+.thankyou_body .ctc_boxes_wrapper .ctc_box{
+	width: 100%;
+	padding: 0 0 15px 0;
+}
+.thankyou_body .ctc_boxes_wrapper .ctc_box:nth-child(3){
+	padding: 0;
+}
+.thankyou_body .ctc_boxes_wrapper .ctc_box .icon_txt span.text{
+	font-size: 16px;
+}
+
+}
+/* Smartphones (landscape) ----------- */
+@media only screen and (min-width : 321px) {
+/* Styles */
+}
+
+/* Smartphones (portrait) ----------- */
+@media only screen and (max-width : 320px) {
+/* Styles */
+}
+

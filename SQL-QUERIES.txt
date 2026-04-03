@@ -1,0 +1,12 @@
+SELECT YEAR(created_at) as Y, MONTH(created_at) as m, COUNT(DISTINCT id) as patients FROM `patients` GROUP BY y, m;
+
+SELECT DATE_FORMAT(created_at,'%b') as month,
+COUNT(DISTINCT id) as patients
+FROM `patients`
+GROUP BY YEAR(created_at), month(created_at)
+ORDER BY YEAR(created_at), month(created_at);
+
+
+DB::select( DB::raw(
+	
+))
